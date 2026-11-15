@@ -18,7 +18,7 @@ jobs:
       - name: Check token presence
         env:
           HAS_TOKEN: ${{ secrets.FORK_SYNC_TOKEN != '' }}
-        run: echo "FORK_SYNC_TOKEN present: $HAS_TOKEN"
+        run: echo "FORK_SYNC_TOKEN present=$HAS_TOKEN"
 
       - name: Checkout target repo
         uses: actions/checkout@v5
